@@ -13,6 +13,7 @@
 11. Upload fajla - slike za više entiteta
 
 # Funkcionalnosti projekta po kontrolerima
+**Paginacija i search su odrađeni za većinu httpget endpointa**
 ## DataController
 1. Popunjavanje baze podataka 
 ## CategoriesController
@@ -30,5 +31,44 @@
 2. Upload slike i upis u bazu
 3. Deaktivacija slike
 4. Brisanje slike
+## LikesController
+1. Dohvatanje svih/pojedinačog lajka
+2. Kreiranje lajka
+3. Deaktivacija lajka
+4. Brisanje lajka
+## PostCategoryController
+1. Dohvatanje svih postova sa kategorijama
+## PostImagesController
+1. Dohvatanje svih postova sa slikama
+## PostTagsController
+1. Dohvatanje svih postova sa tagovima
+## PostsController
+1. Dohvatanje svih/pojedinačnog posta
+2. Kreiranje posta
+3. Deaktivacija posta
+4. Brisanje posta
+## RolesController
+1. Dohvatanje svih/pojedinačne uloge
+2. Kreiranje uloge
+3. Deaktivacija uloge
+4. Brisanje uloge
+## TagsController
+1. Dohvatanje svih/pojedinačog taga
+2. Kreiranje taga
+3. Deaktivacija taga
+4. Brisanje taga
+## TokenController
+1. Generisanje tokena za korisnika
+## UseCaseLogsController
+1. Pretraga svih logova po korisniku, naziva slučaja korišćenja i datuma (opseg datuma od - do *obavezni parametri)
+## UsersController
+1. Dohvatanje svih/pojedinačog usera
+2. Kreiranje usera sa mogućnošću uploada slike koja se direktno upisuje u bazu i uploaduje lokalno
+3. Deaktivacija usera
+4. Brisanje usera
+## UserUseCasesController
+1. Updatovanje user use Caseova
 
+# Konfiguracije 
+Odrađene su sve potrebne konfiguracije za entitete
 
