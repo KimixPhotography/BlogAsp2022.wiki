@@ -74,3 +74,6 @@ Odrađene su sve potrebne konfiguracije za entitete
 
 #Extension metode
 Kreirane su i upotrebljene neke extension metode 
+
+# Validacije
+Svaki endpoint koji menja stanje sistema je detaljno validiran sa odgovarajućom ispravnom porukom o grešci
