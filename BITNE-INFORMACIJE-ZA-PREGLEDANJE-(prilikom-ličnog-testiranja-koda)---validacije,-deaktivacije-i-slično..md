@@ -21,7 +21,7 @@
 1. dateFrom, dateTo su obavezni parametri
 
 # Komentari
-1. Kreiranje: 
+## Kreiranje: 
 * zabranjeno je komentarisanje posta koji ne postoji od str. usera koji ne postoji.
 * zabranjena su 2 komentara iste sadržine za post od strane istog usera (primer: spam komentari)
 
