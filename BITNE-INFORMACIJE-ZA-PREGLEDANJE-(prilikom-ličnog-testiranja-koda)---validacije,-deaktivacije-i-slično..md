@@ -18,7 +18,7 @@
 1. Brisanje/Deaktivacija - nemoguće brisanje/deaktivacija ako je tag povezan sa nekim postom
 
 # UseCaseLogs
-1. dateFrom, dateTo su obavezni parametri
+1. dateFrom, dateTo su obavezni parametri, opseg dana je max 30.
 
 # Komentari
 ## Kreiranje: 
