@@ -8,3 +8,6 @@
 6. Autorizacija upotrebom JWT-a
 7. Autorizacija na nivou slučaja korišćenja / uloge
 8. Slanje e-maila - ne radi zbog Google-a, ali je ispravno iskonfigurisana u skladu sa pokaznim materijalima i vraća ispravnu grešku
+9. Ispravno vraćanje statusnih kodova uz HTTP response
+10. Audit log + endpoint za pretragu audit log-a sa pretragom na osnovu korisnika, naziva slučaja korišćenja i datuma (opseg datuma od - do koji su obavezni parametri)
+11.
