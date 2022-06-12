@@ -72,3 +72,5 @@
 # Konfiguracije 
 Odrađene su sve potrebne konfiguracije za entitete
 
+#Extension metode
+Kreirane su i upotrebljene neke extension metode 
