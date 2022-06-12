@@ -11,6 +11,7 @@
 9. Ispravno vraćanje statusnih kodova uz HTTP response
 10. Audit log + endpoint za pretragu audit log-a na osnovu korisnika, naziva slučaja korišćenja i datuma (opseg datuma od - do koji su obavezni parametri)
 11. Upload fajla - slike za više entiteta
+12. Ukljucen je i konzolni log
 
 # Funkcionalnosti projekta po kontrolerima
 **Paginacija i search su odrađeni za većinu httpget endpointa**
