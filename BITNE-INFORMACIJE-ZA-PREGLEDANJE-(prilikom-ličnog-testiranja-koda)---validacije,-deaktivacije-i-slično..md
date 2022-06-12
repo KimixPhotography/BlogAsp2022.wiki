@@ -25,3 +25,10 @@
 * zabranjeno je komentarisanje posta koji ne postoji od str. usera koji ne postoji.
 * zabranjena su 2 komentara iste sadržine za post od strane istog usera (primer: spam komentari)
 
+# Lajkovanje
+## Kreiranje: 
+* zabranjeno je lajkovanje posta koji ne postoji od str. usera koji ne postoji.
+* zabranjena su duplo lajkovanje iste objave 
+
+# Slike
+1. Prikazaće se slika i u nizu postova kada neki bude kreiran
