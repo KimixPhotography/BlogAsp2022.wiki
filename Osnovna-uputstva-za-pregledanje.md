@@ -4,3 +4,7 @@
 
 # UPLOAD BAZE ZBOG EXPORTOVANOG FORMATA
 ![image](https://user-images.githubusercontent.com/58527805/173233777-a5f6d1b3-e64e-4fd2-91c8-efe7902d47b7.png)
+
+
+# BAZA SA PODACIMA FAJL: 
+https://drive.google.com/drive/folders/10bnNtyD04DwpQDKRTS2AxzXXSZ3OQK3y?usp=sharing
